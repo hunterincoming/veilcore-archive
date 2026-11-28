@@ -543,6 +543,38 @@
       },
       "root": "2bb5fb73c4540a2126c3baa4e550dfacd8a561e56446a386352180a5864008a1",
       "sealedAt": "2026-11-26T23:45:17.491Z"
+    },
+    {
+      "anchor": {
+        "blockHeight": 3652929,
+        "network": "mainnet",
+        "txHash": "cd8efe2753e46b18789c53aa96847fd151e6fb1c102d39672376bcd035accd1b"
+      },
+      "batchId": "B-20261128-53AA",
+      "files": {
+        "batch.json": "278942efd28288e6174777e8495bcf20e1d1c2665c068047b3f1c97de9f419bc",
+        "root.bin": "28067e07571d71ce90af0cc80e748b3b65d5cb9159a1fd96a32c56514b1b710c",
+        "root.bin.ots": "f3f1c5f251023dccd9b9f02772eabfc6170158a049f5af46d0ffb26b45edef49",
+        "root.tst": "f3642096bdf250032627ba0764c4b04835d149d852b4db31aa06c2a0c9571517"
+      },
+      "root": "a1f8a6d5cffa8c10e7007c7b395702937e6d682c3733e67a06b0c2d7b0d781aa",
+      "sealedAt": "2026-11-28T16:03:53.411Z"
+    },
+    {
+      "anchor": {
+        "blockHeight": 3653579,
+        "network": "mainnet",
+        "txHash": "03673f1fbabc3d913923f5b5ce67cd8e8ae06ad4157f42d98d6581a7dd62f2fd"
+      },
+      "batchId": "B-20261128-A819",
+      "files": {
+        "batch.json": "b20c7721f8d69d6a98e77b013da9a568a3308f814868e6e401b87470b7ae1a99",
+        "root.bin": "3854f19891d5aaa5cc72f4deb9da6b60d4092e870230a364e89ca36d00f80057",
+        "root.bin.ots": "7d2210d6a4c67276040d7235e4594ea09362799a262d1a1a746d8c562d5d169b",
+        "root.tst": "31f42d18198e57e691291d318857e8599ce5e78c4eff3b758611a415943ea80a"
+      },
+      "root": "1de5bfe2a881dba9b3e64af904e1e40ec65668080a47c5086e55319fa5072d44",
+      "sealedAt": "2026-11-28T17:05:20.508Z"
     }
   ],
   "format": "veilcore-mirror/1",
