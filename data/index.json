@@ -575,6 +575,22 @@
       },
       "root": "1de5bfe2a881dba9b3e64af904e1e40ec65668080a47c5086e55319fa5072d44",
       "sealedAt": "2026-11-28T17:05:20.508Z"
+    },
+    {
+      "anchor": {
+        "blockHeight": 3693126,
+        "network": "mainnet",
+        "txHash": "efbc92608fe9e4cbeda53cd045a23e6a7bc80e5397c977512336a8582c6611ac"
+      },
+      "batchId": "B-20261201-99E8",
+      "files": {
+        "batch.json": "c022062c7a4749b64ffca5f7c7de6b2aa3cbf8fd02e86443bb15c07c411724a5",
+        "root.bin": "16006cb406a62de4680b82462a5235613f4b00ce08fabd003af762f313f39f9c",
+        "root.bin.ots": "85b8ca7d2c54ae788aceb607261dd5ce401fd426a3fdc909e57ef348911d2f34",
+        "root.tst": "6055cd8576588bd4cc57320d00d3ce85ac4dd1b03e4988148d6a856fab6cc118"
+      },
+      "root": "6e18843a550e616e7eaae4e24b6ef38fdd0d3bdeed0b0916656c6ada6f49a9ba",
+      "sealedAt": "2026-12-01T11:03:50.448Z"
     }
   ],
   "format": "veilcore-mirror/1",
