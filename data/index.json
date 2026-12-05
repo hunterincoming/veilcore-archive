@@ -7,6 +7,9 @@
         "txHash": "c1e428c882a04b4945af3dbbeb77d42e758d0c89602a9e46e0c43391c0805b25"
       },
       "batchId": "B-20260811-F4A4",
+      "conflicts": [
+        "conflicts/B-20260811-F4A4/2026-12-05-06a2e1b7a4f9"
+      ],
       "files": {
         "batch.json": "215b820325760d62a668e3edb039016f3e67207a64c65175814e8bd994a40701",
         "root.bin": "014bb1eccca43be8f4fc4625e663c4ccc2a64f0b51b0bd46101dc930660c8551",
@@ -23,6 +26,9 @@
         "txHash": "93cfe767554267cb7da124393e7faf9f89b1eb82710df5beff5a0c969c68eab6"
       },
       "batchId": "B-20260914-7CF9",
+      "conflicts": [
+        "conflicts/B-20260914-7CF9/2026-12-05-3c37692e4ba9"
+      ],
       "files": {
         "batch.json": "6d548f64530f5fc3dabf857ef4177ec0332ebfef753b9a56fca10c88a2834b0e",
         "root.bin": "37cfdef67da7adf5ed15ded8d5badb25e65aaf4ce5a446e06a21f4f6fc4892a1",
@@ -39,6 +45,9 @@
         "txHash": "e13c88f5a2fb38cf4feb08d7188d1c0dc3c575a4fb4dba3dbacb2f601896bcbf"
       },
       "batchId": "B-20261011-FE71",
+      "conflicts": [
+        "conflicts/B-20261011-FE71/2026-12-05-1e305a869fe1"
+      ],
       "files": {
         "batch.json": "1cb96765d5693e0f8a5bf511a85d35857f020b086f8fe72a0a1012e5e45f5f46",
         "root.bin": "b4bfd264bb803e4793d4e40a033ef11eaa2d74aeee170b9af5a3c394c92b2bc4",
@@ -55,6 +64,9 @@
         "txHash": "58a0d96440a7692902be951e8bb13c9184ad4fcb8b19a661c1dc9a13b2c57f8c"
       },
       "batchId": "B-20261020-2493",
+      "conflicts": [
+        "conflicts/B-20261020-2493/2026-12-05-d0d0f2ffce71"
+      ],
       "files": {
         "batch.json": "ec5535ea860ae019556219d8a0f684c2cd1bc120d68e38703c80534d2bc26600",
         "root.bin": "e494d10179b84f68992b38fc9727e54056abd47d39938667b3ee5db0136c889d",
@@ -71,6 +83,9 @@
         "txHash": "37fe113cfe9c4c44fccb39357a9566ffd9025536e05839cfb69649106783fed4"
       },
       "batchId": "B-20261020-281C",
+      "conflicts": [
+        "conflicts/B-20261020-281C/2026-12-05-4d891e81cd4f"
+      ],
       "files": {
         "batch.json": "d3d37efa0ef25e1fc0c753cb580e1278e69fdf9497d978601e9ee02df00b8c2a",
         "root.bin": "5fe2d002a45bf4cf44a5d4306fde2a4b71237a26d7a08e62678fd3ae6a3fd2af",
@@ -87,6 +102,9 @@
         "txHash": "b167d99b94a5f65eee59da88ae31ff6d7d637b42dcbb2ad9e0703f07c7dddba2"
       },
       "batchId": "B-20261031-7DF0",
+      "conflicts": [
+        "conflicts/B-20261031-7DF0/2026-12-05-4a5e80eb290a"
+      ],
       "files": {
         "batch.json": "3bce38ab506e3731e8401da62fa6bec234507032d63d2dcd18c9b0af80957423",
         "root.bin": "ff80d3957643444ff0bd9a38257f2fa1a1f226baa076d29a2558939684910491",
@@ -103,6 +121,9 @@
         "txHash": "0596d5021c5d09e17f1fe0454c0f662b9423d7f2242470ea6f3ef7e7c0048a8c"
       },
       "batchId": "B-20261108-0AF6",
+      "conflicts": [
+        "conflicts/B-20261108-0AF6/2026-12-05-8ec18a0c21fc"
+      ],
       "files": {
         "batch.json": "66f621f07b830a922b3e87be4c704ff8f8edcdce3414801a778d0c280f790bca",
         "root.bin": "cad2083954e63453aa3db1763af1b8f89703ecc2d799eb2d2204b4a0fcd1facd",
@@ -119,6 +140,9 @@
         "txHash": "bf679abacd9381f0dec32cf2840e603c7dd20e1fe82c215e4aab6320775a3ec4"
       },
       "batchId": "B-20261108-5151",
+      "conflicts": [
+        "conflicts/B-20261108-5151/2026-12-05-fa5e0f3821d0"
+      ],
       "files": {
         "batch.json": "bd5065c3ca688a1b1d7740c02b388fdb08578a206f346f2117429d95eaa6f4aa",
         "root.bin": "54a052ad5f962e3d88ff5a0e6fe700a088e5256a397f9d1931d00d8c594b3fb9",
@@ -135,6 +159,9 @@
         "txHash": "956f1d6c92d81f8049577111fa5f52d9e7fdc36e58ff4d22e36826a2c5bed21e"
       },
       "batchId": "B-20261108-00DC",
+      "conflicts": [
+        "conflicts/B-20261108-00DC/2026-12-05-2ed17bd5a356"
+      ],
       "files": {
         "batch.json": "9a5eb197742b9917c3478444ff857cb04798f34a9ff297192d5b72a9ddf46e8d",
         "root.bin": "934805d272e7ec9a5cdd926b4711d744722613d0b4ac35baf615e3604f0e6ebc",
@@ -151,6 +178,9 @@
         "txHash": "a9585cc2124cf3fad0f181b479138b832b441cbe9f1c1f508dd24460aefcd377"
       },
       "batchId": "B-20261116-DEBC",
+      "conflicts": [
+        "conflicts/B-20261116-DEBC/2026-12-05-3507f1dfbf82"
+      ],
       "files": {
         "batch.json": "29ce30831a790f11a83510402381c68321d9c766dcfa97bb25cfe2954cc39ef7",
         "root.bin": "56a911f390581756f387239d5b480cc8d42bf840955e2f5572e6645ceaa9b1c0",
@@ -167,6 +197,9 @@
         "txHash": "6d524e42d0ce63e5928de46ec4402142d0a13530cc302f41c6171a44d61274c5"
       },
       "batchId": "B-20261116-AC3F",
+      "conflicts": [
+        "conflicts/B-20261116-AC3F/2026-12-05-3aee16832f1c"
+      ],
       "files": {
         "batch.json": "e255563b99ddd5c9d042067bb4837dfb0f0d6d005f6fda365ce29d9c90922f42",
         "root.bin": "a646399558850a0a99bddfb8c285c1955176909589a80b5bc39a7cdad9092fb8",
@@ -183,6 +216,9 @@
         "txHash": "3ab5bde8f2fdf561b29d058a9c00c5229100f225e155922ec432007c3f7b81c3"
       },
       "batchId": "B-20261117-0F86",
+      "conflicts": [
+        "conflicts/B-20261117-0F86/2026-12-05-7e26f476e13c"
+      ],
       "files": {
         "batch.json": "e10fde7870003bd0547c02bc82d25a56725d79f19ddd1c71eaa4d1e11c41c80c",
         "root.bin": "835700e784ba6bb374680f352b3721bc5ba069062009213a6e8cfb53e8069696",
@@ -199,6 +235,9 @@
         "txHash": "651a6729522005ef88025eaef63bf91f7eb502b5de1fc6622493d34b9c3ce49a"
       },
       "batchId": "B-20261117-7D80",
+      "conflicts": [
+        "conflicts/B-20261117-7D80/2026-12-05-4892c05a76b3"
+      ],
       "files": {
         "batch.json": "cc634910c248dfb862fb4a301398ca170e82595673693c444b748baccd142d9d",
         "root.bin": "15a8ec62eb64bdc20bf57ac3fcc57aaa831e7c273b787dc09efbfd77e50b5d0b",
@@ -215,6 +254,9 @@
         "txHash": "d409df513cdf53252ba5d0258bba7ceab1e66a7fb045fd88041716c2d7772075"
       },
       "batchId": "B-20261117-D8D7",
+      "conflicts": [
+        "conflicts/B-20261117-D8D7/2026-12-05-673515e1c758"
+      ],
       "files": {
         "batch.json": "1ed40af5df79351bab7308c08a845ba1b281f27dd377d65121a12d0fd6809503",
         "root.bin": "30783cd36953406e0489dd4760d3196c76ef11fced1164cbb7e3922192c2a628",
@@ -231,6 +273,9 @@
         "txHash": "36cd0d0a3292f7444ff00512fcad519e3a58b4297151019b8e94cbb755b4adf1"
       },
       "batchId": "B-20261117-8436",
+      "conflicts": [
+        "conflicts/B-20261117-8436/2026-12-05-16d2a3cb6a67"
+      ],
       "files": {
         "batch.json": "f0900cb6fc1908cf41bed9fd74c7939a64b33b9ade5ce893200702dc7492e680",
         "root.bin": "c7a9281f0f1b2cabcd9bb3cfde44502d38a04de8b91e29b0214f82a1e46503c5",
@@ -247,6 +292,9 @@
         "txHash": "5f8fc645393460aae16546dc7c74400fb54fb0ae306c67efd2a849455cb119da"
       },
       "batchId": "B-20261117-3C11",
+      "conflicts": [
+        "conflicts/B-20261117-3C11/2026-12-05-0587708e677f"
+      ],
       "files": {
         "batch.json": "250b1299001bd0ef21460fb8538e47d713d74b1fe316d847c7d257ea2c7c9600",
         "root.bin": "298d6414b944c124c690c1612a5ca0005f86d3f2f8143aebeed3b4fd6025871e",
@@ -263,6 +311,9 @@
         "txHash": "5cb1d40a1a7564a346b8582351a79eada92fa60f1651a5cd969126b10926d7e4"
       },
       "batchId": "B-20261118-9EFB",
+      "conflicts": [
+        "conflicts/B-20261118-9EFB/2026-12-05-fd10e6844c38"
+      ],
       "files": {
         "batch.json": "a5396bad70f46623a7b7a9d8e45beccb62f0e0d9a542653e3a2ed8959a10239d",
         "root.bin": "eb99b058a953126b776c45b6cacd244b598f671e35a0fd5d4e9fff7553237045",
@@ -279,6 +330,9 @@
         "txHash": "51cb8bd13bcb55e8e91a167204cbc6ba404aa1db667d8f1c7e245496b84e9e0d"
       },
       "batchId": "B-20261118-BB86",
+      "conflicts": [
+        "conflicts/B-20261118-BB86/2026-12-05-b0868fcbf54f"
+      ],
       "files": {
         "batch.json": "f9eb4364dc4b04e86d368e00d14b43c901dcc5459e817109eef151a980108518",
         "root.bin": "1e3a6cfb7ea5318fb44ac2445cb64bb9e933002aebbfd23464b26a9a1d8d98b9",
@@ -295,6 +349,9 @@
         "txHash": "495eb87a2bd54467f57d4bea25194cfd702279d79326c660cdf3713e9c251ed3"
       },
       "batchId": "B-20261118-EB89",
+      "conflicts": [
+        "conflicts/B-20261118-EB89/2026-12-05-d9714971b0a9"
+      ],
       "files": {
         "batch.json": "61e90fd547e0dc5948d96df7725a09e2837236f52cca6a955de8d1896022c8fb",
         "root.bin": "03dd853964f761b9fed21ad596b8e6d3cee92082ff4c29e8e6d454d59e658771",
@@ -311,6 +368,9 @@
         "txHash": "1324e73a2cd3a9d5eb0a1fdfb2e93c026aaa1d9e993535eec5b065303e78bda1"
       },
       "batchId": "B-20261118-C44A",
+      "conflicts": [
+        "conflicts/B-20261118-C44A/2026-12-05-4051a0a10fe7"
+      ],
       "files": {
         "batch.json": "1ce5f584bb229c60074a95690f2174f3051bc6091ff5357e23db0d4d66b8692e",
         "root.bin": "00f66914b3b4a02dbf0de03bb2de796efcabfcf6dc005c1a8ca9315efa73a7c1",
@@ -327,6 +387,9 @@
         "txHash": "e843d296c9be0115ea92b4c9c7c4cd0db8e94375f7e657514df210881ee46524"
       },
       "batchId": "B-20261118-93B9",
+      "conflicts": [
+        "conflicts/B-20261118-93B9/2026-12-05-0f63a63ecf1e"
+      ],
       "files": {
         "batch.json": "707ad441d5d8b3450531745d47847d9531896d0457fa593682871631f68936e3",
         "root.bin": "56a652640ef922100dbd89863651b4b0247d0e6892ab55325c984e466cce71b7",
@@ -343,6 +406,9 @@
         "txHash": "4eb46baa4be2ddc4ce1f144be8530d348467d7e8d9d7f3930280c73216cfd1ce"
       },
       "batchId": "B-20261119-084C",
+      "conflicts": [
+        "conflicts/B-20261119-084C/2026-12-05-598b991078aa"
+      ],
       "files": {
         "batch.json": "7a14c50b1ce83392d439ef6b15583ebecfc610bcf088ba9dcadfed02a79c5c2b",
         "root.bin": "9fa2bfdd7129835443ccf4930abbdf09581af12fdb8517bbcfd2571652f4530c",
@@ -359,6 +425,9 @@
         "txHash": "b89c4f38fcdbb61a58a8c3af40331261f8480d5d990a6893e91ea5d3aa4888fb"
       },
       "batchId": "B-20261119-8A71",
+      "conflicts": [
+        "conflicts/B-20261119-8A71/2026-12-05-54da5e6467f3"
+      ],
       "files": {
         "batch.json": "172ed70603b88c0eee215f909f75962b19bf07a0a7b4198c528dc585287d92d2",
         "root.bin": "ac8e34c7951a4031292c0a68cac70e6368cbec40ba9975b8f6108d1c7bee8ee7",
@@ -375,6 +444,9 @@
         "txHash": "5782865e866aa9c9ce9db6644a2c02ea563d4e4b7d3a2f5ac783a9b86b20b987"
       },
       "batchId": "B-20261119-102B",
+      "conflicts": [
+        "conflicts/B-20261119-102B/2026-12-05-49cb8066dc4e"
+      ],
       "files": {
         "batch.json": "e65a4fe5c1bca3fcca8304fe17cb25dd7a4e4f31e68061e4d61571f1dff413c3",
         "root.bin": "7455457f7fdb3fab6ade0c45022418ddb2f14f0939dcb145b8ebd35178bfc377",
@@ -391,6 +463,9 @@
         "txHash": "1a7bddd19e382f9b96c27a1108253aef21da8666610882c48020fb276bdea97a"
       },
       "batchId": "B-20261119-01EC",
+      "conflicts": [
+        "conflicts/B-20261119-01EC/2026-12-05-f1f0f190abd4"
+      ],
       "files": {
         "batch.json": "d4f7d2246a500c5847a824015be2e1f1bd2faec766e9da9af8ee594f8358f888",
         "root.bin": "d674a3b6c0f5f76718734d231c3fd3990f629d36800e75be8971120d4ae0c74b",
@@ -407,6 +482,9 @@
         "txHash": "0486bd7889a5d562d4aa75dbbbc7cbeeb53914afcd9376e0afdfa3b15ee877a1"
       },
       "batchId": "B-20261120-5755",
+      "conflicts": [
+        "conflicts/B-20261120-5755/2026-12-05-f0e4d6e71198"
+      ],
       "files": {
         "batch.json": "0c32ef2c791018fce249692ee2e5dd91f164329d68cca0d1ad4d1c3c9e2d07a2",
         "root.bin": "f85c835045028fb4c1681c92efbf1ba9877e82da9903651a0d32791e9c886cd8",
@@ -423,6 +501,9 @@
         "txHash": "a6d5298b4e18f2a5db2e40fe5df21971322fa76c74a3d4772743f0580f2cfd88"
       },
       "batchId": "B-20261121-D97E",
+      "conflicts": [
+        "conflicts/B-20261121-D97E/2026-12-05-33c0abd0d8ff"
+      ],
       "files": {
         "batch.json": "f27e829c3d44ddc08ff0a5a025723b663fba830be5606dd4ecadb7ed732c7d98",
         "root.bin": "5bedf30df67f4062543bc26585d9be56f0a0eff5324422cbcf5f7d0c2ecf32c0",
@@ -439,6 +520,9 @@
         "txHash": "9b399d4c13fb17f75220279dce43f61ba11e39edd9edd982065065bc29e5907f"
       },
       "batchId": "B-20261121-0ADE",
+      "conflicts": [
+        "conflicts/B-20261121-0ADE/2026-12-05-fa86031c3092"
+      ],
       "files": {
         "batch.json": "af99b46c756c1ece0fbafa2ef79f9d2ff140688ab9c0f9cc4fd8b1e6bac6c980",
         "root.bin": "686c5c1c2fc00fa5e6bea7ede2bab318baa5cc802ff322cf343d2dbd7cfb0213",
@@ -455,6 +539,9 @@
         "txHash": "6d9cdcc1f0924628699c4e42579945de5c89fa3ed6e69c5ed85b67b81bea2649"
       },
       "batchId": "B-20261121-3285",
+      "conflicts": [
+        "conflicts/B-20261121-3285/2026-12-05-d99323e320ed"
+      ],
       "files": {
         "batch.json": "f42ee16de24824ae641f5f1c50ec6c4d2c1f4a681a6d4d69f47a6fea3b890fd5",
         "root.bin": "acc48fc7542fbbddc15002a393a429ff0969ddd6cafbab799236c23cb586b73d",
@@ -471,6 +558,9 @@
         "txHash": "d9505577d6342c926eefad49f61fad4b1f703552c6dfede7dca7daa2c8482771"
       },
       "batchId": "B-20261124-FBBD",
+      "conflicts": [
+        "conflicts/B-20261124-FBBD/2026-12-05-0a80ad1a9015"
+      ],
       "files": {
         "batch.json": "5355c329b472e504e435c549c54e5dd93b2b23adc59ea6d273d0964f54bda7f7",
         "root.bin": "3c176909dd9e552767291eddf97b06295a639a584ee0e24f9bafb739e7b347e9",
@@ -487,6 +577,9 @@
         "txHash": "00a17d49bf29c2ed5d5d106756eabf08a1bff899b4d9905bd4a4fcd8e7506ee4"
       },
       "batchId": "B-20261126-35C4",
+      "conflicts": [
+        "conflicts/B-20261126-35C4/2026-12-05-991910dacaf5"
+      ],
       "files": {
         "batch.json": "b80dadaf767e68f06e3c3549249aeada766005c717a95d1f565628c975965699",
         "root.bin": "eed79f8df80b6647c66c1029404fab85abf6f9c9fb0bd077dec8192b3793a1b1",
@@ -503,6 +596,9 @@
         "txHash": "6c5e75a0c707bfee5747518f38e454803db12353ed4655fb8598fa766eb63cc7"
       },
       "batchId": "B-20261126-6DF6",
+      "conflicts": [
+        "conflicts/B-20261126-6DF6/2026-12-05-65f3919dadc3"
+      ],
       "files": {
         "batch.json": "a3504142dd2e94ebf61b7c78586a44dab08ced061c6681aa725b6d3a5c3256ae",
         "root.bin": "43fa40d9eddc53069032188c30520728db00f1cbbe55c76a32d0d9e1a5bd7fb0",
@@ -519,6 +615,9 @@
         "txHash": "0ade0b4b04d30c56403559a48ee87163ff43d27f8f0c006343bb1bf6bdf9edf5"
       },
       "batchId": "B-20261126-5836",
+      "conflicts": [
+        "conflicts/B-20261126-5836/2026-12-05-5a7e36122f14"
+      ],
       "files": {
         "batch.json": "9c69e0b994fd82c22ceacb44e8e69f3648cac17166194a9e3ab9531eb7f1a3b0",
         "root.bin": "8ab9fb2a9055590ea53c1c9dab6fa134e282b34393f134f720e176ad6d80164e",
@@ -535,6 +634,9 @@
         "txHash": "fc615c2087290404609932eb8600fb7e1b4580fb2a85d14a59313cf63dbcaccf"
       },
       "batchId": "B-20261126-6A8C",
+      "conflicts": [
+        "conflicts/B-20261126-6A8C/2026-12-05-6bf9df4cfb49"
+      ],
       "files": {
         "batch.json": "44b8893e926e351636611255e0d008c8c76da428a239ee573e3ade2f71709919",
         "root.bin": "b8cba8f8020645ffd7f772ec95fc6632ccf79ab28984ddb3ab524663d2efad4f",
@@ -551,6 +653,9 @@
         "txHash": "cd8efe2753e46b18789c53aa96847fd151e6fb1c102d39672376bcd035accd1b"
       },
       "batchId": "B-20261128-53AA",
+      "conflicts": [
+        "conflicts/B-20261128-53AA/2026-12-05-8091073841dd"
+      ],
       "files": {
         "batch.json": "278942efd28288e6174777e8495bcf20e1d1c2665c068047b3f1c97de9f419bc",
         "root.bin": "28067e07571d71ce90af0cc80e748b3b65d5cb9159a1fd96a32c56514b1b710c",
@@ -567,6 +672,9 @@
         "txHash": "03673f1fbabc3d913923f5b5ce67cd8e8ae06ad4157f42d98d6581a7dd62f2fd"
       },
       "batchId": "B-20261128-A819",
+      "conflicts": [
+        "conflicts/B-20261128-A819/2026-12-05-3992fb371088"
+      ],
       "files": {
         "batch.json": "b20c7721f8d69d6a98e77b013da9a568a3308f814868e6e401b87470b7ae1a99",
         "root.bin": "3854f19891d5aaa5cc72f4deb9da6b60d4092e870230a364e89ca36d00f80057",
@@ -583,6 +691,9 @@
         "txHash": "efbc92608fe9e4cbeda53cd045a23e6a7bc80e5397c977512336a8582c6611ac"
       },
       "batchId": "B-20261201-99E8",
+      "conflicts": [
+        "conflicts/B-20261201-99E8/2026-12-05-7f201e45d1a7"
+      ],
       "files": {
         "batch.json": "c022062c7a4749b64ffca5f7c7de6b2aa3cbf8fd02e86443bb15c07c411724a5",
         "root.bin": "16006cb406a62de4680b82462a5235613f4b00ce08fabd003af762f313f39f9c",
