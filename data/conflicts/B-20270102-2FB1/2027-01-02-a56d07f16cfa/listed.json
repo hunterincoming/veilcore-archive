@@ -1,0 +1,19 @@
+{
+  "anchor": {
+    "anchoredAt": "2027-01-02T00:52:48.000Z",
+    "blockHeight": 4126241,
+    "chain": "midnight",
+    "contractAddress": "a04de0a2684f3713276325649540c7278ffd07cba8b014e7489844f319a02347",
+    "network": "mainnet",
+    "testNetwork": false,
+    "txHash": "4ac0c7df0f5d47ce6dc16870c13094983710478c0fd22b20b35392706a8418bc"
+  },
+  "batch_id": "B-20270102-2FB1",
+  "opentimestamps": {
+    "bitcoinBlockHeight": 982693,
+    "bitcoinBlockTime": "2027-01-02T00:59:33.000Z",
+    "status": "bitcoin"
+  },
+  "root": "a0083906605ffba69a5a5d58de94d91a3043a314342a1e7c9d12064533ce4001",
+  "sealed_at": 1798850835152
+}
